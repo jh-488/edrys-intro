@@ -3,6 +3,7 @@ author:   Jihad Hyadi
 
 language: de
 narrator: German Female
+mode: presentation
 
 repository: https://github.com/jh-488/edrys-intro
 
